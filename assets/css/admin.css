@@ -1,0 +1,239 @@
+.wpfh-llm-wrap {
+	max-width: 1180px;
+	margin: 20px 20px 40px 0;
+	color: #0f172a;
+}
+
+.wpfh-llm-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 16px;
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin-bottom: 20px;
+}
+
+.wpfh-llm-header h1 {
+	margin: 0 0 6px;
+	padding: 0;
+	font-size: 22px;
+	line-height: 1.3;
+	color: #0f172a;
+}
+
+.wpfh-llm-subtitle {
+	margin: 0;
+	color: #334155;
+	font-size: 14px;
+}
+
+.wpfh-llm-badge {
+	display: inline-block;
+	padding: 6px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.wpfh-llm-badge-free {
+	background: #f1f5f9;
+	color: #1e293b;
+	border: 1px solid #94a3b8;
+}
+
+.wpfh-llm-badge-pro {
+	background: #0369a1;
+	color: #ffffff;
+}
+
+.wpfh-llm-kpis {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 14px;
+	margin-bottom: 20px;
+}
+
+.wpfh-llm-kpi {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 16px 18px;
+}
+
+.wpfh-llm-kpi-label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #475569;
+	margin-bottom: 6px;
+}
+
+.wpfh-llm-kpi-value {
+	font-size: 24px;
+	line-height: 1.2;
+	color: #0f172a;
+}
+
+.wpfh-llm-kpi-sm {
+	font-size: 18px;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.wpfh-llm-card {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin-bottom: 20px;
+}
+
+.wpfh-llm-card h2 {
+	margin: 0 0 14px;
+	font-size: 17px;
+	color: #0f172a;
+}
+
+.wpfh-llm-card-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.wpfh-llm-card-head h2 {
+	margin: 0;
+}
+
+.wpfh-llm-card-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.wpfh-llm-inline-form {
+	display: inline-block;
+	margin: 0;
+}
+
+.wpfh-llm-preview {
+	background: #0f172a;
+	color: #f8fafc;
+	padding: 16px 18px;
+	border-radius: 8px;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 12.5px;
+	line-height: 1.6;
+	max-height: 300px;
+	overflow: auto;
+	margin: 0;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.wpfh-llm-checks label {
+	display: inline-block;
+	margin-bottom: 6px;
+	color: #0f172a;
+}
+
+.wpfh-llm-bot-table {
+	width: 100%;
+	max-width: 560px;
+	border-collapse: collapse;
+	margin-bottom: 8px;
+}
+
+.wpfh-llm-bot-table th,
+.wpfh-llm-bot-table td {
+	text-align: left;
+	padding: 8px 10px;
+	border-bottom: 1px solid #e2e8f0;
+	color: #0f172a;
+}
+
+.wpfh-llm-bot-table th {
+	background: #f1f5f9;
+	font-weight: 700;
+}
+
+.wpfh-llm-cat-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 6px 14px;
+	max-width: 640px;
+}
+
+.wpfh-llm-table-wrap {
+	overflow-x: auto;
+}
+
+.wpfh-llm-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 13px;
+}
+
+.wpfh-llm-table th {
+	text-align: left;
+	padding: 10px 12px;
+	background: #f1f5f9;
+	color: #0f172a;
+	font-weight: 700;
+	border-bottom: 2px solid #cbd5e1;
+}
+
+.wpfh-llm-table td {
+	padding: 10px 12px;
+	border-bottom: 1px solid #e2e8f0;
+	color: #1e293b;
+}
+
+.wpfh-llm-empty {
+	text-align: center;
+	color: #475569;
+	padding: 20px 12px !important;
+}
+
+.wpfh-llm-mono {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 12px;
+}
+
+.wpfh-llm-footer-note {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	background: #f8fafc;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	padding: 12px 16px;
+	font-size: 13px;
+	color: #334155;
+}
+
+.wpfh-llm-footer-note a {
+	color: #0369a1;
+	font-weight: 700;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.wpfh-llm-footer-note a:hover {
+	text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+	.wpfh-llm-kpis {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
