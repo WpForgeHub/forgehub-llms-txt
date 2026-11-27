@@ -26,6 +26,14 @@ Serve a virtual `/llms.txt` Markdown index of your site title, description, and 
 | AI Bot Hit Counter (hits, last path & UTC timestamp per crawler) | — | Yes |
 | Priority Support | — | Yes |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub LLMs.txt & AI Crawler Manager WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Download the latest `forgehub-llms-txt-free.zip` from [GitHub Releases](https://github.com/WpForgeHub/forgehub-llms-txt/releases).
@@ -36,3 +44,11 @@ Serve a virtual `/llms.txt` Markdown index of your site title, description, and 
 
 - Product Page & Pro: https://wpforgehub.com/product/llms-txt/
 - Support: support@wpforgehub.com
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/llms-txt/](https://wpforgehub.com/product/llms-txt/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
